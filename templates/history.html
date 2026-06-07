@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chat History</title>
+</head>
+<body>
+
+<h1>Chat History</h1>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>User Message</th>
+        <th>Bot Response</th>
+    </tr>
+
+    {% for chat in chats %}
+    <tr>
+        <td>{{ chat[0] }}</td>
+        <td>{{ chat[1] }}</td>
+        <td>{{ chat[2] }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+</body>
+</html>
